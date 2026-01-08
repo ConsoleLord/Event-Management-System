@@ -1,0 +1,32 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+gunicorn==21.2.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Admin Panel
+sqladmin==0.16.1
+
+# Authentication & Security
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+
+# Configuration
+python-dotenv==1.0.1
+
+# Forms & File Upload
+python-multipart==0.0.6
+
+# Middleware
+starlette==0.35.1
+
+# Monitoring & Error Tracking (optional but recommended)
+# sentry-sdk[fastapi]==1.39.2
+
+# Rate Limiting (optional but recommended for production)
+# slowapi==0.1.9
+# redis==5.0.1
